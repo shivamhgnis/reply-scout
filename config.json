@@ -1,0 +1,12 @@
+{
+  "profile": "profile/wiseguyxl.json",
+  "draftsPerRun": { "min": 5, "max": 8 },
+  "threadAgeDays": { "min": 90, "max": 730 },
+  "minScore": 5,
+  "queriesPerRun": 12,
+  "redditRequestDelayMs": 6500,
+  "redditUsername": "bholenaught",
+  "userAgent": "reply-scout/0.1 (personal read-only research script)",
+  "performanceCheckDays": [7, 30],
+  "reviewPort": 4321
+}

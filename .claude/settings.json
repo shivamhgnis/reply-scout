@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/reddit.mjs:*)",
+      "Bash(node scripts/queries.mjs:*)",
+      "Bash(node scripts/log.mjs:*)",
+      "Bash(node scripts/check-performance.mjs:*)",
+      "Bash(node scripts/report.mjs:*)",
+      "Bash(git pull:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Write(.cache/run/**)"
+    ]
+  }
+}

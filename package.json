@@ -1,0 +1,13 @@
+{
+  "name": "reply-scout",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "review": "node review/server.mjs",
+    "queries": "node scripts/queries.mjs",
+    "check": "node scripts/check-performance.mjs",
+    "report": "node scripts/report.mjs"
+  }
+}

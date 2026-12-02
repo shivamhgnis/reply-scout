@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>reply-scout</title>
+<style>
+  :root { --bg:#f6f6f4; --card:#fff; --ink:#1c1c1a; --muted:#6b6b66; --line:#e3e2dd; --accent:#2f5fd0; --ok:#1f7a4d; --warn:#a15c00; --bad:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141413; --card:#1e1e1c; --ink:#ecebe6; --muted:#9b9a94; --line:#33322f; --accent:#7aa2ff; --ok:#5cc28f; --warn:#e0a050; --bad:#ff8a80; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  header { position:sticky; top:0; background:var(--bg); border-bottom:1px solid var(--line); padding:12px 16px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; z-index:1; }
+  h1 { font-size:17px; margin:0; }
+  nav { display:flex; gap:4px; flex-wrap:wrap; }
+  nav button { background:none; border:1px solid transparent; color:var(--muted); padding:6px 10px; border-radius:6px; cursor:pointer; font:inherit; }
+  nav button.on { border-color:var(--line); background:var(--card); color:var(--ink); }
+  main { max-width:860px; margin:0 auto; padding:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:16px; }
+  .meta { color:var(--muted); font-size:13px; display:flex; gap:10px; flex-wrap:wrap; }
+  .title { font-size:16px; font-weight:600; margin:6px 0; }
+  .title a { color:var(--ink); }
+  .why { font-size:13px; color:var(--muted); margin:6px 0 10px; }
+  .score { font-weight:600; }
+  .s-hi { color:var(--ok); } .s-mid { color:var(--warn); } .s-lo { color:var(--bad); }
+  textarea { width:100%; min-height:190px; font:inherit; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:10px; resize:vertical; }
+  input[type=text] { width:100%; font:inherit; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:6px 8px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; align-items:center; }
+  button.act { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--ink); padding:7px 12px; border-radius:7px; cursor:pointer; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .small { font-size:13px; color:var(--muted); }
+  .empty { color:var(--muted); text-align:center; padding:48px 0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:10px; margin-bottom:20px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; }
+  .stat b { display:block; font-size:22px; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; margin-bottom:20px; font-size:14px; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:500; }
+  h2 { font-size:15px; margin:18px 0 8px; }
+  .tablewrap { overflow-x:auto; }
+  .toast { position:fixed; bottom:16px; left:50%; transform:translateX(-50%); background:var(--ink); color:var(--bg); padding:8px 14px; border-radius:8px; opacity:0; transition:opacity .2s; }
+  .toast.show { opacity:1; }
+  label { display:flex; gap:6px; align-items:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>reply-scout</h1>
+  <nav id="tabs">
+    <button data-tab="draft" class="on">To review</button>
+    <button data-tab="approved">Approved</button>
+    <button data-tab="posted">Posted</button>
+    <button data-tab="skipped">Skipped</button>
+    <button data-tab="stats">Performance</button>
+  </nav>
+</header>
+<main id="main"></main>
+<div class="toast" id="toast"></div>
+<script>
+const MARKETS = { us:'US', uk:'UK', ca:'Canada', au:'Australia', ae:'UAE' };
+let tab = 'draft', items = [];
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+const toast = (msg) => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1800); };
+const age = (utc) => utc ? `${Math.round((Date.now()/1000 - utc) / 86400 / 30)} months old` : '';
+const text = (i) => i.finalText ?? i.draft;
+
+async function save(id, patch) {
+  const r = await fetch(`/api/items/${id}`, { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(patch) });
+  if (!r.ok) { toast('Could not save'); throw new Error('save failed'); }
+  const updated = await r.json();
+  items = items.map((i) => i.id === id ? updated : i);
+  return updated;
+}
+
+function card(i) {
+  const cls = i.score >= 8 ? 's-hi' : i.score >= 6 ? 's-mid' : 's-lo';
+  const where = [MARKETS[i.market] || null, i.location].filter(Boolean).join(' · ');
+  const checks = (i.checks || []).map((c) => `day ${c.day}: ${c.upvotes ?? '?'} upvotes, ${c.replies ?? '?'} replies${c.removed ? ', <b>removed</b>' : ''}`).join(' · ');
+  let actions = '';
+  if (i.status === 'draft' || i.status === 'approved') actions = `
+    <div class="row">
+      <button class="act primary" data-do="copyopen">Copy &amp; open thread</button>
+      ${i.status === 'draft' ? '<button class="act" data-do="approve">Approve for later</button>' : ''}
+      <button class="act" data-do="posted">I posted it</button>
+      <button class="act" data-do="skip">Skip</button>
+    </div>`;
+  if (i.status === 'skipped') actions = `<div class="row"><button class="act" data-do="restore">Move back to review</button></div>`;
+  if (i.status === 'posted') actions = `
+    <div class="row" style="flex-direction:column;align-items:stretch">
+      <span class="small">Link to your comment (on Reddit: Share → Copy link). Needed to track upvotes and replies.</span>
+      <input type="text" data-field="commentUrl" value="${esc(i.commentUrl || '')}" placeholder="https://www.reddit.com/r/…/comments/…/…/…/">
+    </div>
+    <div class="row">
+      <label><input type="checkbox" data-field="lead" ${i.lead ? 'checked' : ''}> This led to a lead or DM</label>
+    </div>
+    <div class="row"><input type="text" data-field="leadNotes" value="${esc(i.leadNotes || '')}" placeholder="Lead notes (who, what they asked)"></div>
+    ${checks ? `<p class="small">${checks}</p>` : '<p class="small">Upvotes and replies are checked at 7 and 30 days.</p>'}`;
+  return `<div class="card" data-id="${i.id}">
+    <div class="meta"><span>r/${esc(i.subreddit)}</span><span>${age(i.postCreatedUtc)}</span><span class="score ${cls}">fit ${i.score}/10</span><span>${esc(i.industry)} · ${esc(i.service)}</span>${where ? `<span>${esc(where)}</span>` : ''}</div>
+    <div class="title"><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></div>
+    <div class="why">${esc(i.reasons)}${i.page ? ` · Matching page: <a href="${esc(i.page)}" target="_blank" rel="noopener">${esc(i.page.replace('https://',''))}</a>` : ''}</div>
+    ${i.status === 'posted' || i.status === 'skipped' ? `<div class="small" style="white-space:pre-wrap">${esc(text(i))}</div>` : `<textarea data-field="finalText">${esc(text(i))}</textarea>`}
+    ${actions}
+  </div>`;
+}
+
+function renderList() {
+  const list = items.filter((i) => i.status === tab).sort((a, b) => b.score - a.score);
+  const blurb = { draft:'Edit if needed, then copy the reply, open the thread and post it yourself.', approved:'Approved but not posted yet.', posted:'Add the link to each comment so its performance can be tracked.', skipped:'Skipped drafts. Skips teach the next runs what not to pick.' }[tab];
+  $('#main').innerHTML = `<p class="small">${blurb}</p>` + (list.length ? list.map(card).join('') : '<div class="empty">Nothing here.</div>');
+}
+
+function tableOf(rows, label) {
+  if (!rows.length) return '<p class="small">Nothing yet.</p>';
+  return `<div class="tablewrap"><table><tr><th>${label}</th><th>Drafted</th><th>Approved</th><th>Skipped</th><th>Posted</th><th>Upvotes</th><th>Replies</th><th>Leads</th></tr>${rows.map((r) => `<tr><td>${esc(r.name)}</td><td>${r.drafted}</td><td>${r.approved}</td><td>${r.skipped}</td><td>${r.posted}</td><td>${r.upvotes}</td><td>${r.replies}</td><td>${r.leads}</td></tr>`).join('')}</table></div>`;
+}
+
+async function renderStats() {
+  const s = await (await fetch('/api/stats')).json();
+  const t = s.totals;
+  const tile = (label, v) => `<div class="stat"><span class="small">${label}</span><b>${v ?? '–'}</b></div>`;
+  $('#main').innerHTML = `
+    <div class="grid">
+      ${tile('Runs', t.runs)}${tile('Threads checked', t.threadsChecked)}${tile('Drafts', t.drafted)}${tile('Approval rate', t.approvalRate == null ? null : t.approvalRate + '%')}
+      ${tile('Posted', t.posted)}${tile('Removed', t.removed)}${tile('Avg upvotes (7d)', t.avgUpvotes7d)}${tile('Avg replies (7d)', t.avgReplies7d)}
+      ${tile('Avg upvotes (30d)', t.avgUpvotes30d)}${tile('Avg replies (30d)', t.avgReplies30d)}${tile('Leads', t.leads)}${tile('Edited before posting', t.editedBeforePosting)}
+    </div>
+    <h2>By industry</h2>${tableOf(s.byIndustry, 'Industry')}
+    <h2>By service</h2>${tableOf(s.byService, 'Service')}
+    <h2>By subreddit</h2>${tableOf(s.bySubreddit, 'Subreddit')}
+    <h2>By market</h2>${tableOf(s.byMarket, 'Market')}
+    <h2>Recent runs</h2>${s.recentRuns.length ? `<div class="tablewrap"><table><tr><th>When</th><th>Queries</th><th>Threads found</th><th>Read</th><th>Drafted</th><th>Notes</th></tr>${s.recentRuns.map((r) => `<tr><td>${esc(new Date(r.at).toLocaleString())}</td><td>${r.queries ?? ''}</td><td>${r.threadsFound ?? ''}</td><td>${r.threadsRead ?? ''}</td><td>${r.drafted ?? ''}</td><td>${esc(r.notes ?? '')}</td></tr>`).join('')}</table></div>` : '<p class="small">No runs yet.</p>'}`;
+}
+
+async function render() {
+  document.querySelectorAll('#tabs button').forEach((b) => b.classList.toggle('on', b.dataset.tab === tab));
+  if (tab === 'stats') return renderStats();
+  items = await (await fetch('/api/items')).json();
+  renderList();
+}
+
+$('#tabs').addEventListener('click', (e) => { if (e.target.dataset.tab) { tab = e.target.dataset.tab; render(); } });
+
+$('#main').addEventListener('click', async (e) => {
+  const act = e.target.dataset.do; if (!act) return;
+  const el = e.target.closest('.card'); const id = el.dataset.id;
+  const ta = el.querySelector('textarea');
+  if (ta) await save(id, { finalText: ta.value });
+  const i = items.find((x) => x.id === id);
+  if (act === 'copyopen') {
+    try { await navigator.clipboard.writeText(ta ? ta.value : text(i)); toast('Reply copied. Paste it in the thread.'); } catch { toast('Copy failed: select the text and copy it'); }
+    window.open(i.url, '_blank', 'noopener');
+    if (i.status === 'draft') { await save(id, { status:'approved' }); }
+    return;
+  }
+  if (act === 'approve') { await save(id, { status:'approved' }); toast('Approved'); }
+  if (act === 'skip') { await save(id, { status:'skipped' }); toast('Skipped'); }
+  if (act === 'restore') { await save(id, { status:'draft' }); toast('Back in review'); }
+  if (act === 'posted') { await save(id, { status:'posted' }); toast('Marked posted. Add the comment link on the Posted tab.'); }
+  renderList();
+});
+
+$('#main').addEventListener('change', async (e) => {
+  const f = e.target.dataset.field; if (!f) return;
+  const id = e.target.closest('.card').dataset.id;
+  const v = e.target.type === 'checkbox' ? e.target.checked : e.target.value;
+  await save(id, { [f]: v }); toast('Saved');
+});
+
+render();
+</script>
+</body>
+</html>

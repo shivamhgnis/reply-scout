@@ -1,0 +1,1024 @@
+{
+  "_note": "Generated from the wiseguyxl.com site data (src/data in the website repo). Regenerate when the site adds services, industries or pages.",
+  "business": {
+    "name": "WiseGuyXL",
+    "person": "Shivam Singh",
+    "website": "https://wiseguyxl.com",
+    "basedIn": "Bengaluru, India",
+    "summary": "Freelance marketer working as WiseGuyXL: SEO, PPC, email marketing, AI-search optimization (AEO/GEO), web development, SaaS development and automation for professional services, healthcare, home services and industrial businesses in the US, UK, Canada, Australia and the UAE."
+  },
+  "voice": {
+    "disclosure": "Always say plainly that you are the person behind WiseGuyXL, in first person, e.g. \"I run WiseGuyXL and do this for dental practices.\" Never pretend to be a neutral third party or a past customer.",
+    "style": [
+      "Lead with genuinely useful advice that answers the exact question asked (2-4 short paragraphs or a short list).",
+      "Mention WiseGuyXL once, near the end, as one option that fits their situation; name the specific service and industry it matches.",
+      "No links, no URLs, no prices, no \"DM me\", no hard sell, no superlatives like \"the best\".",
+      "Sound like a practitioner on Reddit: plain words, specific details, no corporate tone, no emojis, no hashtags.",
+      "Acknowledge the thread is old when it is (e.g. \"Late to this, but in case it helps anyone landing here from search...\").",
+      "Use the spelling of the poster's country when it is clear (UK/AU/AE: optimise, colour; US/CA: optimize).",
+      "80-220 words. Every reply must be written for its thread; never reuse sentences across replies."
+    ]
+  },
+  "services": [
+    {
+      "key": "seo",
+      "name": "SEO",
+      "description": "Technical, on-page and content-led SEO for law firms, accountants, financial advisors and B2B brands across the US, UK, Canada, Australia and the UAE."
+    },
+    {
+      "key": "ppc",
+      "name": "PPC",
+      "description": "Google Ads, Microsoft Ads and paid social management built around cost per qualified lead, for law firms, accountants, financial advisors and B2B companies."
+    },
+    {
+      "key": "email-marketing",
+      "name": "Email Marketing",
+      "description": "Lifecycle email, nurture sequences and newsletters that turn enquiries and past clients into revenue, with consent and deliverability handled properly."
+    },
+    {
+      "key": "aeo-geo",
+      "name": "AEO / GEO",
+      "description": "Answer Engine and Generative Engine Optimization so AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews mention and cite your firm."
+    },
+    {
+      "key": "web-development",
+      "name": "Web Development",
+      "description": "Fast, accessible, SEO-ready websites built on Next.js and modern CMSs, designed to turn visitors into enquiries."
+    },
+    {
+      "key": "saas-development",
+      "name": "SaaS Development",
+      "description": "Custom SaaS platforms, MVPs and internal tools, from validation to scale, built by someone who also knows how to market them."
+    },
+    {
+      "key": "automation",
+      "name": "Automation",
+      "description": "Workflow and AI automation for intake, onboarding, follow-up and reporting, so your team spends time on clients, not admin."
+    }
+  ],
+  "aeoSubServices": [
+    {
+      "key": "chatgpt-seo",
+      "name": "ChatGPT SEO",
+      "description": "Increase how often ChatGPT mentions and links to your firm when buyers ask for recommendations in your field."
+    },
+    {
+      "key": "google-ai-overviews",
+      "name": "Google AI Overviews",
+      "description": "Get your pages cited in Google AI Overviews and AI Mode, and protect click-through as AI answers take over search results."
+    },
+    {
+      "key": "ai-visibility-tracking",
+      "name": "AI Visibility Tracking",
+      "description": "Monthly tracking of how often your brand is mentioned and cited by ChatGPT, Gemini, Perplexity and Google AI Overviews compared with competitors."
+    },
+    {
+      "key": "ai-readiness-audit",
+      "name": "AI Readiness Audit",
+      "description": "A one-off audit of whether AI crawlers can access, understand and trust your website, with a prioritized fix list."
+    }
+  ],
+  "industries": [
+    {
+      "key": "law-firms",
+      "name": "Law Firms",
+      "description": "Marketing for law firms: SEO, Google Ads and AI-search visibility for personal injury, family, immigration, estate planning and business law practices."
+    },
+    {
+      "key": "accountants",
+      "name": "Accountants & CPAs",
+      "description": "SEO, PPC, email and automation for accounting firms, CPAs and tax advisors who want steady, recurring clients rather than seasonal spikes."
+    },
+    {
+      "key": "financial-advisors",
+      "name": "Financial Advisors",
+      "description": "Compliance-aware SEO, PPC and content marketing for financial advisors, planners, RIAs and wealth managers."
+    },
+    {
+      "key": "msp-it",
+      "name": "MSPs & IT Services",
+      "description": "SEO, PPC, AI-search and automation for managed service providers, IT support companies and cybersecurity firms selling high-value contracts."
+    },
+    {
+      "key": "dental",
+      "name": "Dental Practices",
+      "description": "Local SEO, Google Ads and booking automation for dental practices, orthodontists and implant clinics."
+    },
+    {
+      "key": "med-spas",
+      "name": "Med Spas & Aesthetics",
+      "description": "SEO, paid social, Google Ads and rebooking automation for med spas, aesthetic clinics and cosmetic practices, within strict advertising rules."
+    },
+    {
+      "key": "home-services",
+      "name": "Home Services",
+      "description": "Local SEO, Google Ads and Local Services Ads for HVAC, roofing, plumbing, electrical and other home-service businesses."
+    },
+    {
+      "key": "cnc-machine-shops",
+      "name": "CNC Machine Shops",
+      "description": "SEO, Google Ads and websites for CNC machine shops and job shops. More qualified RFQs from engineers and buyers, tracked back to where they came from."
+    },
+    {
+      "key": "metal-fabrication",
+      "name": "Metal Fabrication",
+      "description": "SEO, Google Ads and websites for sheet metal and custom fabrication shops that want new OEM accounts and less reliance on a few large customers."
+    },
+    {
+      "key": "forklift-dealers",
+      "name": "Forklift Dealers & Rental",
+      "description": "SEO, Google Ads and automation for forklift dealers, rental fleets and repair shops. Service and equipment leads tracked separately, including slow deals."
+    },
+    {
+      "key": "fire-protection",
+      "name": "Fire Protection Contractors",
+      "description": "SEO, Google Ads and automation for fire sprinkler and suppression contractors. Win inspection contracts, quote every deficiency and keep accounts."
+    },
+    {
+      "key": "commercial-roofing",
+      "name": "Commercial Roofing",
+      "description": "SEO, Google Ads and websites for commercial and flat roofing contractors. Reach property and facility managers, and track every lead to a signed job."
+    },
+    {
+      "key": "industrial-testing",
+      "name": "Industrial Testing & NDT",
+      "description": "SEO, websites and automation for NDT and inspection firms. Pass the approved-vendor check and turn one-off inspections into recurring programs."
+    },
+    {
+      "key": "elder-law",
+      "name": "Elder Law Firms",
+      "description": "SEO, Google Ads and intake automation for elder law and Medicaid planning attorneys. Reach families facing a care decision with clear, compliant content."
+    },
+    {
+      "key": "estate-planning",
+      "name": "Estate Planning Firms",
+      "description": "SEO, Google Ads, email and referral systems for estate planning, wills and trusts attorneys competing with online will-makers on trust and clarity."
+    },
+    {
+      "key": "home-care",
+      "name": "Home Care Agencies",
+      "description": "SEO, Google Ads and intake automation for non-medical home care agencies. More private-pay clients, less reliance on directories, every inquiry tracked."
+    }
+  ],
+  "markets": [
+    {
+      "code": "us",
+      "name": "United States",
+      "industries": [
+        "cnc-machine-shops",
+        "metal-fabrication",
+        "forklift-dealers",
+        "fire-protection",
+        "commercial-roofing",
+        "industrial-testing",
+        "elder-law",
+        "estate-planning",
+        "home-care",
+        "law-firms",
+        "accountants",
+        "financial-advisors",
+        "msp-it",
+        "dental",
+        "med-spas",
+        "home-services"
+      ]
+    },
+    {
+      "code": "uk",
+      "name": "United Kingdom",
+      "industries": [
+        "cnc-machine-shops",
+        "metal-fabrication",
+        "forklift-dealers",
+        "fire-protection",
+        "commercial-roofing",
+        "industrial-testing",
+        "elder-law",
+        "estate-planning",
+        "home-care",
+        "law-firms",
+        "accountants",
+        "financial-advisors",
+        "msp-it",
+        "dental",
+        "med-spas",
+        "home-services"
+      ]
+    },
+    {
+      "code": "ca",
+      "name": "Canada",
+      "industries": [
+        "law-firms",
+        "accountants",
+        "financial-advisors",
+        "msp-it",
+        "dental",
+        "med-spas",
+        "home-services"
+      ]
+    },
+    {
+      "code": "au",
+      "name": "Australia",
+      "industries": [
+        "law-firms",
+        "accountants",
+        "financial-advisors",
+        "msp-it",
+        "dental",
+        "med-spas",
+        "home-services"
+      ]
+    },
+    {
+      "code": "ae",
+      "name": "United Arab Emirates",
+      "industries": [
+        "law-firms",
+        "accountants",
+        "financial-advisors",
+        "msp-it",
+        "dental",
+        "med-spas",
+        "home-services"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://wiseguyxl.com/services/seo/",
+      "service": "seo",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/services/ppc/",
+      "service": "ppc",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/services/email-marketing/",
+      "service": "email-marketing",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/services/aeo-geo/",
+      "service": "aeo-geo",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/services/web-development/",
+      "service": "web-development",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/services/saas-development/",
+      "service": "saas-development",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/services/automation/",
+      "service": "automation",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/services/aeo-geo/chatgpt-seo/",
+      "service": "aeo-geo",
+      "subService": "chatgpt-seo",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/services/aeo-geo/google-ai-overviews/",
+      "service": "aeo-geo",
+      "subService": "google-ai-overviews",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/services/aeo-geo/ai-visibility-tracking/",
+      "service": "aeo-geo",
+      "subService": "ai-visibility-tracking",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/services/aeo-geo/ai-readiness-audit/",
+      "service": "aeo-geo",
+      "subService": "ai-readiness-audit",
+      "industry": null,
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/law-firms/",
+      "service": null,
+      "industry": "law-firms",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/accountants/",
+      "service": null,
+      "industry": "accountants",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/financial-advisors/",
+      "service": null,
+      "industry": "financial-advisors",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/msp-it/",
+      "service": null,
+      "industry": "msp-it",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/dental/",
+      "service": null,
+      "industry": "dental",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/med-spas/",
+      "service": null,
+      "industry": "med-spas",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/home-services/",
+      "service": null,
+      "industry": "home-services",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/cnc-machine-shops/",
+      "service": null,
+      "industry": "cnc-machine-shops",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/metal-fabrication/",
+      "service": null,
+      "industry": "metal-fabrication",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/forklift-dealers/",
+      "service": null,
+      "industry": "forklift-dealers",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/fire-protection/",
+      "service": null,
+      "industry": "fire-protection",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/commercial-roofing/",
+      "service": null,
+      "industry": "commercial-roofing",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/industrial-testing/",
+      "service": null,
+      "industry": "industrial-testing",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/elder-law/",
+      "service": null,
+      "industry": "elder-law",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/estate-planning/",
+      "service": null,
+      "industry": "estate-planning",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/home-care/",
+      "service": null,
+      "industry": "home-care",
+      "market": null
+    },
+    {
+      "url": "https://wiseguyxl.com/us/",
+      "service": null,
+      "industry": null,
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/cnc-machine-shops/",
+      "service": null,
+      "industry": "cnc-machine-shops",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/metal-fabrication/",
+      "service": null,
+      "industry": "metal-fabrication",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/forklift-dealers/",
+      "service": null,
+      "industry": "forklift-dealers",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/fire-protection/",
+      "service": null,
+      "industry": "fire-protection",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/commercial-roofing/",
+      "service": null,
+      "industry": "commercial-roofing",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/industrial-testing/",
+      "service": null,
+      "industry": "industrial-testing",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/elder-law/",
+      "service": null,
+      "industry": "elder-law",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/estate-planning/",
+      "service": null,
+      "industry": "estate-planning",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/home-care/",
+      "service": null,
+      "industry": "home-care",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/law-firms/",
+      "service": null,
+      "industry": "law-firms",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/accountants/",
+      "service": null,
+      "industry": "accountants",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/financial-advisors/",
+      "service": null,
+      "industry": "financial-advisors",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/msp-it/",
+      "service": null,
+      "industry": "msp-it",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/dental/",
+      "service": null,
+      "industry": "dental",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/med-spas/",
+      "service": null,
+      "industry": "med-spas",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/home-services/",
+      "service": null,
+      "industry": "home-services",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/",
+      "service": null,
+      "industry": null,
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/cnc-machine-shops/",
+      "service": null,
+      "industry": "cnc-machine-shops",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/metal-fabrication/",
+      "service": null,
+      "industry": "metal-fabrication",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/forklift-dealers/",
+      "service": null,
+      "industry": "forklift-dealers",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/fire-protection/",
+      "service": null,
+      "industry": "fire-protection",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/commercial-roofing/",
+      "service": null,
+      "industry": "commercial-roofing",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/industrial-testing/",
+      "service": null,
+      "industry": "industrial-testing",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/elder-law/",
+      "service": null,
+      "industry": "elder-law",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/estate-planning/",
+      "service": null,
+      "industry": "estate-planning",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/home-care/",
+      "service": null,
+      "industry": "home-care",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/solicitors/",
+      "service": null,
+      "industry": "law-firms",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/accountants/",
+      "service": null,
+      "industry": "accountants",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/financial-advisers/",
+      "service": null,
+      "industry": "financial-advisors",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/msp-it/",
+      "service": null,
+      "industry": "msp-it",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/dental/",
+      "service": null,
+      "industry": "dental",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/aesthetic-clinics/",
+      "service": null,
+      "industry": "med-spas",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/trades/",
+      "service": null,
+      "industry": "home-services",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/",
+      "service": null,
+      "industry": null,
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/law-firms/",
+      "service": null,
+      "industry": "law-firms",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/accountants/",
+      "service": null,
+      "industry": "accountants",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/financial-advisors/",
+      "service": null,
+      "industry": "financial-advisors",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/msp-it/",
+      "service": null,
+      "industry": "msp-it",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/dental/",
+      "service": null,
+      "industry": "dental",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/med-spas/",
+      "service": null,
+      "industry": "med-spas",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/home-services/",
+      "service": null,
+      "industry": "home-services",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/",
+      "service": null,
+      "industry": null,
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/lawyers/",
+      "service": null,
+      "industry": "law-firms",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/accountants/",
+      "service": null,
+      "industry": "accountants",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/financial-advisers/",
+      "service": null,
+      "industry": "financial-advisors",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/msp-it/",
+      "service": null,
+      "industry": "msp-it",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/dental/",
+      "service": null,
+      "industry": "dental",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/cosmetic-clinics/",
+      "service": null,
+      "industry": "med-spas",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/trades/",
+      "service": null,
+      "industry": "home-services",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/",
+      "service": null,
+      "industry": null,
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/law-firms/",
+      "service": null,
+      "industry": "law-firms",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/accountants/",
+      "service": null,
+      "industry": "accountants",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/financial-advisers/",
+      "service": null,
+      "industry": "financial-advisors",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/msp-it/",
+      "service": null,
+      "industry": "msp-it",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/dental/",
+      "service": null,
+      "industry": "dental",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/aesthetic-clinics/",
+      "service": null,
+      "industry": "med-spas",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/home-services/",
+      "service": null,
+      "industry": "home-services",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/law-firms/seo/",
+      "service": "seo",
+      "industry": "law-firms",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/law-firms/ppc/",
+      "service": "ppc",
+      "industry": "law-firms",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/accountants/seo/",
+      "service": "seo",
+      "industry": "accountants",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/accountants/ppc/",
+      "service": "ppc",
+      "industry": "accountants",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/financial-advisors/seo/",
+      "service": "seo",
+      "industry": "financial-advisors",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/us/industries/financial-advisors/ppc/",
+      "service": "ppc",
+      "industry": "financial-advisors",
+      "market": "us"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/solicitors/seo/",
+      "service": "seo",
+      "industry": "law-firms",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/solicitors/ppc/",
+      "service": "ppc",
+      "industry": "law-firms",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/accountants/seo/",
+      "service": "seo",
+      "industry": "accountants",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/accountants/ppc/",
+      "service": "ppc",
+      "industry": "accountants",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/financial-advisers/seo/",
+      "service": "seo",
+      "industry": "financial-advisors",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/uk/industries/financial-advisers/ppc/",
+      "service": "ppc",
+      "industry": "financial-advisors",
+      "market": "uk"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/law-firms/seo/",
+      "service": "seo",
+      "industry": "law-firms",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/law-firms/ppc/",
+      "service": "ppc",
+      "industry": "law-firms",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/accountants/seo/",
+      "service": "seo",
+      "industry": "accountants",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/accountants/ppc/",
+      "service": "ppc",
+      "industry": "accountants",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/financial-advisors/seo/",
+      "service": "seo",
+      "industry": "financial-advisors",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/ca/industries/financial-advisors/ppc/",
+      "service": "ppc",
+      "industry": "financial-advisors",
+      "market": "ca"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/lawyers/seo/",
+      "service": "seo",
+      "industry": "law-firms",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/lawyers/ppc/",
+      "service": "ppc",
+      "industry": "law-firms",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/accountants/seo/",
+      "service": "seo",
+      "industry": "accountants",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/accountants/ppc/",
+      "service": "ppc",
+      "industry": "accountants",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/financial-advisers/seo/",
+      "service": "seo",
+      "industry": "financial-advisors",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/au/industries/financial-advisers/ppc/",
+      "service": "ppc",
+      "industry": "financial-advisors",
+      "market": "au"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/law-firms/seo/",
+      "service": "seo",
+      "industry": "law-firms",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/law-firms/ppc/",
+      "service": "ppc",
+      "industry": "law-firms",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/accountants/seo/",
+      "service": "seo",
+      "industry": "accountants",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/accountants/ppc/",
+      "service": "ppc",
+      "industry": "accountants",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/financial-advisers/seo/",
+      "service": "seo",
+      "industry": "financial-advisors",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/ae/industries/financial-advisers/ppc/",
+      "service": "ppc",
+      "industry": "financial-advisors",
+      "market": "ae"
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/cnc-machine-shops/toledo/",
+      "service": null,
+      "industry": "cnc-machine-shops",
+      "market": "us",
+      "city": "toledo",
+      "title": "SEO and Google Ads for CNC machine shops in Toledo"
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/cnc-machine-shops/wichita/",
+      "service": null,
+      "industry": "cnc-machine-shops",
+      "market": "us",
+      "city": "wichita",
+      "title": "SEO for aerospace machine shops in Wichita"
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/cnc-machine-shops/greenville-sc/",
+      "service": null,
+      "industry": "cnc-machine-shops",
+      "market": "us",
+      "city": "greenville-sc",
+      "title": "SEO for machine shops in Greenville–Spartanburg"
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/cnc-machine-shops/windsor-on/",
+      "service": null,
+      "industry": "cnc-machine-shops",
+      "market": "us",
+      "city": "windsor-on",
+      "title": "SEO for tool, die and mould shops in Windsor-Essex"
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/metal-fabrication/sheffield/",
+      "service": null,
+      "industry": "metal-fabrication",
+      "market": "us",
+      "city": "sheffield",
+      "title": "SEO for metal fabrication firms in Sheffield and Rotherham"
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/industrial-testing/baton-rouge/",
+      "service": null,
+      "industry": "industrial-testing",
+      "market": "us",
+      "city": "baton-rouge",
+      "title": "SEO and Google Ads for NDT and inspection companies in Baton Rouge"
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/industrial-testing/sarnia/",
+      "service": null,
+      "industry": "industrial-testing",
+      "market": "us",
+      "city": "sarnia",
+      "title": "SEO for NDT and inspection firms in Sarnia"
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/industrial-testing/edmonton/",
+      "service": null,
+      "industry": "industrial-testing",
+      "market": "us",
+      "city": "edmonton",
+      "title": "SEO for NDT and inspection companies in Edmonton and Nisku"
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/industrial-testing/teesside/",
+      "service": null,
+      "industry": "industrial-testing",
+      "market": "us",
+      "city": "teesside",
+      "title": "SEO for NDT and inspection firms on Teesside"
+    },
+    {
+      "url": "https://wiseguyxl.com/industries/commercial-roofing/tulsa/",
+      "service": null,
+      "industry": "commercial-roofing",
+      "market": "us",
+      "city": "tulsa",
+      "title": "SEO and Google Ads for commercial roofing contractors in Tulsa"
+    }
+  ]
+}
